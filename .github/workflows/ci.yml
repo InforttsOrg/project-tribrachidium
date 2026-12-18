@@ -1,13 +1,44 @@
 name: tribrachidium CI
+
 on:
   push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, macOS, ARM64]
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Run validation
-        run: ./validate-release.sh
+      - name: Add Flutter to PATH
+        run: |
+          test -x "$HOME/develop/flutter/bin/flutter" || { echo "::error::Flutter not found at $HOME/develop/flutter"; exit 1; }
+          echo "$HOME/develop/flutter/bin" >> "$GITHUB_PATH"
+      - name: Clone sibling shared package
+        # pubspec.yaml depends on infortts_shared via path ../../shared, i.e. next to the workspace.
+        run: |
+          rm -rf "$GITHUB_WORKSPACE/../shared"
+          git clone --depth 1 https://github.com/InforttsOrg/shared.git "$GITHUB_WORKSPACE/../shared"
+      - name: Flutter analyze and test
+        working-directory: mobile
+        run: |
+          flutter pub get
+          flutter analyze --no-fatal-infos --no-fatal-warnings
+          if [ -d test ]; then flutter test; fi
+      - name: Remove sibling shared package
+        if: always()
+        run: |
+          case "$GITHUB_WORKSPACE" in
+            */_work/*) rm -rf "$GITHUB_WORKSPACE/../shared" ;;
+          esac
+      - name: Cleanup
+        if: always()
+        uses: InforttsOrg/ci-actions/cleanup@main
