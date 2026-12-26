@@ -1,5 +1,13 @@
 # 🧬 Project Tribrachidium — App & Project Design System Registry
 
+<!-- github-badges:start -->
+[![Stars](https://img.shields.io/github/stars/InforttsOrg/project-tribrachidium?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-tribrachidium/stargazers) [![Forks](https://img.shields.io/github/forks/InforttsOrg/project-tribrachidium?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-tribrachidium/network/members) [![Watchers](https://img.shields.io/github/watchers/InforttsOrg/project-tribrachidium?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-tribrachidium/watchers) [![Issues](https://img.shields.io/github/issues/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/pulls) [![Contributors](https://img.shields.io/github/contributors/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/graphs/contributors)
+
+[![Last Commit](https://img.shields.io/github/last-commit/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/commits) [![Commit Activity](https://img.shields.io/github/commit-activity/m/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/pulse) [![Top Language](https://img.shields.io/github/languages/top/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium) [![Repo Size](https://img.shields.io/github/repo-size/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium) [![License](https://img.shields.io/github/license/InforttsOrg/project-tribrachidium?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium) [![Release](https://img.shields.io/github/v/release/InforttsOrg/project-tribrachidium?include_prereleases&style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/releases) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/InforttsOrg/project-tribrachidium/pulls)
+
+[![CI: Ci](https://github.com/InforttsOrg/project-tribrachidium/actions/workflows/ci.yml/badge.svg)](https://github.com/InforttsOrg/project-tribrachidium/actions/workflows/ci.yml)
+<!-- github-badges:end -->
+
 > **Status:** Scaffolding & Requirements Layer Complete
 > **Operational Domain:** `design.infortts.com`
 > **Private Container Network Port:** `8045`
@@ -74,3 +82,27 @@ The gate validates, and blocks the release when any check fails:
   then the gate reports the check as not applicable instead of claiming a PASS),
 * the `ci/upload_to_hf.py` CLI contract, its fail-closed behaviour, and the
   completeness of `.env.example`.
+
+<!-- github-insights:start -->
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#InforttsOrg/project-tribrachidium&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-tribrachidium&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-tribrachidium&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=InforttsOrg/project-tribrachidium&type=Date" />
+  </picture>
+</a>
+
+## Contributors & Activity
+
+<a href="https://github.com/InforttsOrg/project-tribrachidium/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=InforttsOrg/project-tribrachidium" />
+</a>
+
+- [Pulse & Summary](https://github.com/InforttsOrg/project-tribrachidium/pulse) · [Commit Activity](https://github.com/InforttsOrg/project-tribrachidium/graphs/commit-activity) · [Contributors Graph](https://github.com/InforttsOrg/project-tribrachidium/graphs/contributors) · [Network Graph](https://github.com/InforttsOrg/project-tribrachidium/network) · [Issues](https://github.com/InforttsOrg/project-tribrachidium/issues) · [Pull Requests](https://github.com/InforttsOrg/project-tribrachidium/pulls)
+
+<!-- github-insights:end -->
